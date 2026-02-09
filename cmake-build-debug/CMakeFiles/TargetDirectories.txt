@@ -1,0 +1,3 @@
+C:/Users/Alp/Desktop/assaignment 2/cmake-build-debug/CMakeFiles/CNG213_Assignment2.dir
+C:/Users/Alp/Desktop/assaignment 2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Alp/Desktop/assaignment 2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
